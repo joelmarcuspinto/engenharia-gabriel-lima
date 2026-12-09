@@ -2,7 +2,7 @@
   "name": "engenharia-gabriel-lima",
   "private": true,
   "scripts": {
-    "build": "tailwindcss -c tailwind.config.js -i src/input.css -o css/site.css --minify"
+    "build": "tailwindcss -c tailwind.config.js -i input.css -o site.css --minify"
   },
   "devDependencies": {
     "tailwindcss": "3.4.19"
